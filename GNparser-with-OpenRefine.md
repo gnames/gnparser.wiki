@@ -4,11 +4,15 @@ _Version 0.1_ | 2023-09-26
 Contributors: @amandawhitmire, @dimus
 
 ## Existing OpenRefine Documentation
+
 * [OpenRefine user manual](https://openrefine.org/docs)
 * OpenRefine documentation on [reconciliation](https://openrefine.org/docs/manual/reconciling)
 * GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
 
 ## Parse scientific names in OpenRefine with GNparser
+
+OpenRefine is a very powerful way to massage, normalize, combine, transform data. For scientific names it is very useful to normalize them
+using parsers. In this example we extract canonical for to use it for reconciliation with Wikidata, however the same approach can be used to extract, authorship, years, etc from scientific names.
 
 This documentation starts at the step where you have already created an OpenRefine project and have a column of scientific names (e.g., “Verbatim Name” below). If needed, see the documentation linked above to get started with installing OpenRefine and creating a project.
 
