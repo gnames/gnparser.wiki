@@ -7,7 +7,9 @@ Contributors: @amandawhitmire, @dimus
 
 * [OpenRefine user manual](https://openrefine.org/docs)
 * OpenRefine documentation on [reconciliation](https://openrefine.org/docs/manual/reconciling)
-* GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine](https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
+* GBIF documentation about loading data and basic OpenRefine functionality (faceting, editing, etc.): [Use of OpenRefine]
+(https://docs.gbif.org/course-data-mobilization/course-docs/OpenRefine-Exercise3c-EN.pdf)
+* Name reconciliation with [GNverifier and OpenRefine](https://github.com/gnames/gnverifier/wiki/Using-GNverifier-with-OpenRefine)
 
 ## Parse scientific names in OpenRefine with GNparser
 
